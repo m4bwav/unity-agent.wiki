@@ -18,5 +18,5 @@ New to this? Start with [Getting started](Getting-Started).
 | `unity-agent-cli` | The official Unity CLI and Pipeline package: editors, open and close, live Editor commands, tests, builds, `unity mcp` |
 | `unity-agent-headless` | Batchmode, the Test Framework from the command line, an offline compile check, log locations |
 | `unity-agent-mcp` | Which MCP bridge fits which client, and when MCP beats the CLI |
-| `unity-agent-workflow` | Working safely in a Unity repo: the verification ladder, YAML and .meta rules, tests |
+| `unity-agent-workflow` | Working safely in a Unity repo: the verification ladder, YAML and .meta rules, tests; building scenes from a description, changing prefabs, taking pictures and finding broken or hidden objects ([scenes.md](https://github.com/m4bwav/unity-agent/blob/master/skills/unity-agent-workflow/references/scenes.md)) |
 | `unity-agent-packages` | Unity packages from scripts: manifest edits, OpenUPM, version traps |
